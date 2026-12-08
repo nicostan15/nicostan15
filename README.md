@@ -122,15 +122,15 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 *Object-oriented Java application based on a 3-tier architecture.*
 - Focus: software analysis (UML/DCD), database design (MySQL), and high-quality code (JUnit/Javadoc).
 
-### 🏠 Personal HomeLab & Media Infrastructure
-*Self-hosted infrastructure enthusiast.*
-
-I manage a dedicated **Proxmox** home lab on a mini-server to explore virtualization, containerization, and self-hosting.
-
-- **Virtualization**: Proxmox VE (PVE) management.
-- **Media Stack**: Jellyfin, Sonarr, Radarr, Prowlarr, qBittorrent.
-- **Network & Security**: Nginx Reverse Proxy & Pi-hole for network-wide ad-blocking.
-- **Projects**: SportFin (custom monitoring), continuous experimentation with Linux containers & services.
+### 🏠 [Personal HomeLab – Proxmox & Security Lab](https://github.com/nicostan15/homelab)
+*Mini PC running Proxmox, every service in its own LXC container. Mostly used to practice networking and security.*
+- **SIEM**: **Wazuh** with agents on every container and the Proxmox host, custom detection rules and alerts to my phone (ntfy).
+- **Active response**: SSH brute force or a honeypot login gets the attacker's IP blocked for 10 minutes on every machine at once.
+- **Deception**: **OpenCanary** honeypot posing as a NAS with fake FTP, SSH, Telnet, web login, MySQL, VNC and Redis.
+- **Vulnerability scanning**: weekly **Greenbone** scan of the whole network, findings fixed (weak SSH MACs, exposed `.git` folder).
+- **Backups**: **Proxmox Backup Server** with daily incremental, deduplicated backups (5× smaller), encrypted offsite sync to OneDrive and weekly verification.
+- **Network & services**: **Pi-hole** DNS, **Caddy** reverse proxy, **Tailscale** for remote access (no open ports), **Jellyfin** with Intel QSV transcoding.
+- **Automation**: monthly updates with snapshots first, disk health monitoring (SMART) and a self-built **Homepage** dashboard.
 
 ---
 
