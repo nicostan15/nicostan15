@@ -99,12 +99,14 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 - **Application stack**: Nginx, ASP.NET runtime, and MariaDB.
 - **Reproducible setup**: the environment can be rebuilt from scratch without manual server configuration.
 
-### 🖥️ [Windows Server II – Automated AD/DNS/CA Infrastructure](https://github.com/nicostan15/Windows-Server-II-portofolio) (HoGent)
-*In progress — fully scripted Windows Server domain deployment via Vagrant & PowerShell.*
-- **Automation-first**: single `vagrant up` deploys a domain controller, DNS, CA, and DHCP across 3 Windows Server Core VMs + 1 Windows 11 RSAT client.
-- **Active Directory**: domain/forest promotion scripted end-to-end (functional level Windows Server 2025), with idempotent OU structure and user provisioning (Domain Admins/Domain Users).
-- **Troubleshooting**: resolved a WinRM authentication breakage caused by domain-controller promotion by reconfiguring Vagrant's WinRM transport.
-- **Next up**: DNS (primary/secondary, zone transfers), Certification Authority, IIS, and firewall hardening.
+### 🖥️ [Windows Server II – Automated AD Infrastructure & SQL Server High Availability](https://github.com/nicostan15/Windows-Server-II-portofolio) (HoGent)
+*Windows Server 2025 domain deployed via Vagrant & PowerShell, extended with a highly available SQL Server backend for an HTTPS web app.*
+- **Automation-first**: single `vagrant up` deploys AD DS, primary/secondary DNS with zone transfers, an Enterprise Root CA with Web Enrollment, and DHCP across 3 Windows Server Core VMs + 1 Windows 11 RSAT client.
+- **Security**: CA trust distributed via GPO, default-deny Windows Firewall with role-scoped rules applied idempotently on every boot.
+- **High availability**: 2-node Windows Server Failover Cluster with file share witness, running a SQL Server 2025 **Always On Availability Group** (synchronous commit, automatic failover, automatic seeding) behind a listener.
+- **Web app**: ASP.NET Core Blazor app on IIS over HTTPS with a certificate from the domain CA, connecting to the AG listener with least-privilege Windows authentication.
+- **Verified failover**: took each node down in turn; the database, SSMS access and the web app kept working without data loss.
+- **Troubleshooting**: fixed cluster nodes dropping out after reboot (firewall script disabling the built-in cluster rules used by the virtual cluster adapter), recovered a corrupted SQL registry after a failed `Enable-SqlAlwaysOn`, and resolved missing WSFC permissions for the SQL service.
 
 ### 🛠️ [System Engineering Project](https://github.com/HoGentTIN/system-engineering-project-25-26-sep2526-a04)
 *Trajectory for managing scalable IT-infrastructure.*
