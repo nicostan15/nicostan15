@@ -1,20 +1,3 @@
-Ik heb de links geopend zoals een bezoeker zonder login ze ziet. Twee ervan werken niet (fout 404):
-
-| Link | Resultaat |
-|---|---|
-| DevOps-project | ❌ 404 (privé in de organisatie `HOGENT-RISE`) |
-| System Engineering Project | ❌ 404 (privé in de organisatie `HoGentTIN`) |
-| Windows Server II | ✅ werkt |
-| Langflow CVE (repo van Jorrit) | ✅ werkt |
-| Cacti CVE | ✅ werkt |
-| Homelab | ✅ werkt |
-| GitHub-profiel | ✅ werkt |
-
-Je LinkedIn-link kon ik niet testen, want LinkedIn blokkeert automatische checks. Open die zelf even in een privévenster.
-
-Bij de twee privé-repo's heb ik de link weggehaald en een privacyvermelding toegevoegd. Verder heb ik alleen de aanpassingen doorgevoerd die ik eerder voorstelde: de DevOps-sectie, de nieuwe badges, de regel onder de badges en de Education-regel. De rest is ongewijzigd.
-
-```markdown
 # Nicholas Stanescu
 
 <p align="center">
@@ -197,4 +180,3 @@ Eager to learn · Team player · Stress-resistant · Flexible · Proactive
 - Email: [nicholas.c.stanescu@gmail.com](mailto:nicholas.c.stanescu@gmail.com)
 - GitHub: [nicostan15](https://github.com/nicostan15)
 - LinkedIn: [Nicholas Stanescu](https://www.linkedin.com/in/nicholas-stanescu-b6b120422/)
-```
