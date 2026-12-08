@@ -1,3 +1,20 @@
+Ik heb de links geopend zoals een bezoeker zonder login ze ziet. Twee ervan werken niet (fout 404):
+
+| Link | Resultaat |
+|---|---|
+| DevOps-project | ❌ 404 (privé in de organisatie `HOGENT-RISE`) |
+| System Engineering Project | ❌ 404 (privé in de organisatie `HoGentTIN`) |
+| Windows Server II | ✅ werkt |
+| Langflow CVE (repo van Jorrit) | ✅ werkt |
+| Cacti CVE | ✅ werkt |
+| Homelab | ✅ werkt |
+| GitHub-profiel | ✅ werkt |
+
+Je LinkedIn-link kon ik niet testen, want LinkedIn blokkeert automatische checks. Open die zelf even in een privévenster.
+
+Bij de twee privé-repo's heb ik de link weggehaald en een privacyvermelding toegevoegd. Verder heb ik alleen de aanpassingen doorgevoerd die ik eerder voorstelde: de DevOps-sectie, de nieuwe badges, de regel onder de badges en de Education-regel. De rest is ongewijzigd.
+
+```markdown
 # Nicholas Stanescu
 
 <p align="center">
@@ -24,7 +41,7 @@ Cybersecurity is my favorite field, with a particular interest in network securi
 
 - Networking: Cisco networking, routing and switching, IPv4/IPv6, VLANs, subnetting, DNS, and DHCP.
 - Systems: Linux administration, Windows Server, Active Directory, virtualization, and web hosting.
-- Automation & DevOps: Bash, PowerShell, Vagrant, Ansible, Git, and Jenkins CI/CD.
+- Automation & DevOps: Bash, PowerShell, Vagrant, Ansible, Git, Jenkins CI/CD, Docker, Kubernetes, and monitoring with Prometheus and Grafana.
 - Cybersecurity: network traffic analysis, web security, system hardening, and authorized penetration-testing labs.
 - Development & databases: Java, Python, HTML, CSS, JavaScript, SQL, and database design.
 
@@ -55,9 +72,12 @@ Routing & switching · Subnetting · Firewalls · Linux administration · Window
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
   <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
 </p>
 
-Infrastructure as Code · Configuration management · CI/CD · Deployment automation
+Infrastructure as Code · Configuration management · CI/CD · Deployment automation · Monitoring & logging · Secrets management
 
 ### 💻 Programming & databases
 <p>
@@ -91,13 +111,16 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 
 ## 🚀 Projects
 
-### ⚙️ [DevOps Test Environment – Vagrant & Ansible](https://github.com/nicostan15/devops-ops-2627-group-3) (HoGent)
-*In progress — Infrastructure-as-Code project for deploying and managing a multi-server test environment with CI/CD.*
-- **Automated multi-VM environment**: one `vagrant up` creates an Ansible control server, application server, database server, and build server.
-- **Central configuration management**: Ansible configures all managed VMs through reusable roles and a single playbook.
-- **CI/CD with Jenkins**: a dedicated build server runs Jenkins to build, test, and deploy the .NET application.
-- **Application stack**: Nginx, ASP.NET runtime, and MariaDB.
+### ⚙️ DevOps Infrastructure as Code: Ansible, Jenkins & Monitoring (HoGent)
+*In progress. Team of four acting as the Ops team for a .NET web application, from local test environment to cloud servers.*
+- **Automated multi-VM environment**: one `vagrant up` creates an Ansible control server, application server, database server and build server.
+- **Configuration management**: Ansible roles for Nginx, ASP.NET runtime, MariaDB, a mail server and Jenkins, used for both the test environment and the cloud servers.
+- **CI/CD with Jenkins**: builds, tests and deploys the .NET application.
+- **Monitoring & logging**: Prometheus and Node Exporter with Grafana dashboards for the servers, the database and the application, plus central logging with Grafana Alloy and Loki. All deployed by Ansible.
+- **Secrets management**: moved all hardcoded passwords to Ansible Vault, so provisioning runs without manual steps.
 - **Reproducible setup**: the environment can be rebuilt from scratch without manual server configuration.
+
+*🔒 Repository is private: due to HoGent privacy rules this repo can't be made public yet. Happy to walk through it on request.*
 
 ### 🖥️ [Windows Server II – Automated AD Infrastructure & SQL Server High Availability](https://github.com/nicostan15/Windows-Server-II-portofolio) (HoGent)
 *Windows Server 2025 domain deployed via Vagrant & PowerShell, extended with a highly available SQL Server backend for an HTTPS web app.*
@@ -108,12 +131,14 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 - **Verified failover**: took each node down in turn; the database, SSMS access and the web app kept working without data loss.
 - **Troubleshooting**: fixed cluster nodes dropping out after reboot (firewall script disabling the built-in cluster rules used by the virtual cluster adapter), recovered a corrupted SQL registry after a failed `Enable-SqlAlwaysOn`, and resolved missing WSFC permissions for the SQL service.
 
-### 🛠️ [System Engineering Project](https://github.com/HoGentTIN/system-engineering-project-25-26-sep2526-a04)
+### 🛠️ System Engineering Project (HoGent)
 *Trajectory for managing scalable IT-infrastructure.*
 - **Cloud & Containerization**: WordPress on **Azure**, management via **Docker**.
 - **Enterprise-ready**: Setup of **NetBox** (IPAM), **Nextcloud**, and **High Availability database clusters** (MariaDB).
 - **Network Simulation**: Complex topologies in **Packet Tracer** (IPv4/IPv6).
 - **Storage & PXE**: Enterprise storage (RAID/NFS/iSCSI) & network-based booting.
+
+*🔒 Repository is private: due to HoGent privacy rules this repo can't be made public yet. Happy to walk through it on request.*
 
 ### 🛡️ Cybersecurity & Exploit Research (HoGent NPE)
 *Analyses and proof-of-concept research for RCE vulnerabilities in controlled lab environments.*
@@ -172,3 +197,4 @@ Eager to learn · Team player · Stress-resistant · Flexible · Proactive
 - Email: [nicholas.c.stanescu@gmail.com](mailto:nicholas.c.stanescu@gmail.com)
 - GitHub: [nicostan15](https://github.com/nicostan15)
 - LinkedIn: [Nicholas Stanescu](https://www.linkedin.com/in/nicholas-stanescu-b6b120422/)
+```
