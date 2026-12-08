@@ -139,6 +139,7 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 - **Deception**: **OpenCanary** honeypot posing as a NAS with fake FTP, SSH, Telnet, web login, MySQL, VNC and Redis.
 - **Vulnerability scanning**: weekly **Greenbone** scan of the whole network, findings fixed (weak SSH MACs, exposed `.git` folder).
 - **Backups**: **Proxmox Backup Server** with daily incremental, deduplicated backups (5× smaller), encrypted offsite sync to OneDrive and weekly verification.
+- **Monitoring**: **Prometheus** and **Grafana** with graphs of the host, every container, power usage, Wazuh alerts and backups, kept for 90 days.
 - **Network & services**: **Pi-hole** DNS, **Caddy** reverse proxy, **Tailscale** for remote access (no open ports), **Jellyfin** with Intel QSV transcoding.
 - **Automation**: monthly updates with snapshots first, disk health monitoring (SMART) and a self-built **Homepage** dashboard.
 
