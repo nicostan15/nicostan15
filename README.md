@@ -143,6 +143,15 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 - **Network & services**: **Pi-hole** DNS, **Caddy** reverse proxy, **Tailscale** for remote access (no open ports), **Jellyfin** with Intel QSV transcoding.
 - **Automation**: monthly updates with snapshots first, disk health monitoring (SMART) and a self-built **Homepage** dashboard.
 
+What happens when someone logs in to the honeypot (replay with an example IP, try it yourself on [my portfolio](https://nicostan15.github.io/#projects)):
+
+<a href="https://nicostan15.github.io/#projects">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/honeypot-dark.svg">
+    <img src="assets/honeypot-light.svg" width="640" alt="Animation: a login attempt on the honeypot triggers a Wazuh rule, after which the IP address is blocked on every machine">
+  </picture>
+</a>
+
 ---
 
 ## 💼 Work experience
@@ -179,5 +188,6 @@ Eager to learn · Team player · Stress-resistant · Flexible · Proactive
 ## 📫 Contact
 
 - Email: [nicholas.c.stanescu@gmail.com](mailto:nicholas.c.stanescu@gmail.com)
+- Portfolio: [nicostan15.github.io](https://nicostan15.github.io)
 - GitHub: [nicostan15](https://github.com/nicostan15)
 - LinkedIn: [Nicholas Stanescu](https://www.linkedin.com/in/nicholas-stanescu-b6b120422/)
