@@ -1,186 +1,53 @@
 # Nicholas Stanescu
 
-**Portfolio: [nicostan15.github.io](https://nicostan15.github.io)**
+Third-year Applied Computer Science student at HOGENT, specializing in network and system administration. Incoming intern at Deloitte. I like breaking things to understand how they work, which is basically how I ended up in cybersecurity.
 
-<p align="center">
-  <img src="https://img.shields.io/badge/IT%20Student-Network%20%26%20Infrastructure-1f4e79?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Location-Ninove%2C%20Belgium-2f6f9f?style=for-the-badge&logo=googlemaps&logoColor=white" />
-  <img src="https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Networking-0f766e?style=for-the-badge&logo=hackthebox&logoColor=white" />
-</p>
+**[Portfolio](https://nicostan15.github.io)** · [LinkedIn](https://www.linkedin.com/in/nicholas-c-stanescu/) · [Email](mailto:nicholas.c.stanescu@gmail.com)
 
----
+## Projects
 
-## 👨‍💻 About me
+### Infrastructure Automation with Ansible, Jenkins, Docker and Kubernetes
+*Sep 2026 – present · individual*
 
-I’m a Bachelor student in Applied Informatics at HoGent, specializing in Network & System Administration. I’m passionate about technology and enjoy learning by building, experimenting, and solving problems.
+A virtual network built with Vagrant and configured with Ansible: a VyOS router, DNS, an HTTPS web server, a database and a Jenkins server. Jenkins runs in Docker and builds, tests and deploys a web application over SSH. In a later lab I deployed applications on a Kubernetes cluster.
 
-Cybersecurity is my favorite field, with a particular interest in network security and system hardening. In my free time, I run a Proxmox homelab to explore virtualization, containers, self-hosting, and security.
+Private repository because of school rules. Happy to walk you through it.
 
----
+### [Proxmox Homelab](https://github.com/nicostan15/homelab)
+*Jun 2026 – present · personal*
 
-## 🎓 Education
+My home server turned security lab: Wazuh SIEM on every machine, a honeypot posing as a NAS, automatic IP blocking, weekly vulnerability scans and daily backups. My own scanner once registered itself in my SIEM, so that's fixed now.
 
-### Bachelor Applied Informatics
-**HoGent – Hogeschool Gent** | **Network & System Administration**  
-**2024 – present**
+### [Automated Windows Server Infrastructure with SQL Server High Availability](https://github.com/nicostan15/Windows-Server-II-portofolio)
+*Sep 2026 – Dec 2026*
 
-- Networking: Cisco networking, routing and switching, IPv4/IPv6, VLANs, subnetting, DNS, and DHCP.
-- Systems: Linux administration, Windows Server, Active Directory, virtualization, and web hosting.
-- Automation & DevOps: Bash, PowerShell, Vagrant, Ansible, Git, Jenkins CI/CD, Docker, Kubernetes, and monitoring with Prometheus and Grafana.
-- Cybersecurity: network traffic analysis, web security, system hardening, and authorized penetration-testing labs.
-- Development & databases: Java, Python, HTML, CSS, JavaScript, SQL, and database design.
+One `vagrant up` builds a Windows Server 2025 domain with Active Directory, DNS, DHCP and a certificate authority. On top of it runs a two-node SQL Server Always On cluster that kept working, without losing data, when I shut down one server at a time.
 
----
+### DevOps Infrastructure as Code with Ansible, Jenkins and Monitoring
+*Sep 2026 – Dec 2026 · team of four*
 
-## 🧰 Technical skills
+Automated test and cloud environments for a .NET application, with Jenkins for building, testing and deploying. I worked mainly on the Ansible roles, the monitoring with Prometheus, Grafana and Loki, and the security of the setup.
 
-### 🌐 Networking & systems
-<p>
-  <img src="https://img.shields.io/badge/Cisco-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" />
-  <img src="https://img.shields.io/badge/IPv4%20%26%20IPv6-334155?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/VLAN%20%26%20Routing-334155?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/DNS%20%26%20DHCP-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D4?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Active%20Directory-005A9C?style=for-the-badge" />
-</p>
+Private repository because of school rules. Happy to walk you through it.
 
-Routing & switching · Subnetting · Firewalls · Linux administration · Windows Server · Active Directory
+### Cybersecurity & Exploitation: HoGent NPE
+*Apr 2026 – Jun 2026 · with a classmate*
 
-### ⚙️ Automation & DevOps
-<p>
-  <img src="https://img.shields.io/badge/Vagrant-1868F2?style=for-the-badge&logo=vagrant&logoColor=white" />
-  <img src="https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white" />
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white" />
-  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white" />
-</p>
+Two critical remote code execution vulnerabilities, reproduced in an isolated lab: [Langflow (CVE-2026-33017)](https://github.com/Jorrit-VM/CVE-2026-33017) and [Cacti (CVE-2022-46169)](https://github.com/nicostan15/CVE-2022-46169). Both include the steps to reproduce and how to defend against it.
 
-Infrastructure as Code · Configuration management · CI/CD · Deployment automation · Monitoring & logging · Secrets management
+### System Engineering Project
+*Sep 2025 – Dec 2025 · group project*
 
-### 💻 Programming & databases
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS-663399?style=for-the-badge&logo=css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white" />
-</p>
+A full IT infrastructure from the ground up: a segmented Cisco network with VLANs and least-privilege access lists, redundant Active Directory with DHCP failover, NetBox filled through its API, and WordPress on Docker behind a reverse proxy.
 
-Object-oriented programming · Responsive web development · Database design · UML · Unit testing
+### Alhambra Dice Game
+*Feb 2025 – Jun 2025 · group project*
 
-### 🛡️ Cybersecurity & Exploit Research
-<p>
-  <img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" />
-  <img src="https://img.shields.io/badge/Nmap-214478?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-2596CD?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Vulnerability%20Research-E11D48?style=for-the-badge" />
-</p>
+A digital version of the board game in Java, with separate layers for the interface, game logic and data, a MySQL database and JUnit tests.
 
-Network scanning · Packet analysis · Web security · Vulnerability analysis · Linux hardening · Authorized penetration-testing labs
+## What I work with
 
-*Security tools are used exclusively in authorized coursework, lab environments, and personal test systems.*
-
----
-
-## 🚀 Projects
-
-### ⚙️ DevOps Infrastructure as Code: Ansible, Jenkins & Monitoring (HoGent)
-*In progress. Team of four acting as the Ops team for a .NET web application, from local test environment to cloud servers.*
-- **Automated multi-VM environment**: one `vagrant up` creates an Ansible control server, application server, database server and build server.
-- **Configuration management**: Ansible roles for Nginx, ASP.NET runtime, MariaDB, a mail server and Jenkins, used for both the test environment and the cloud servers.
-- **CI/CD with Jenkins**: builds, tests and deploys the .NET application.
-- **Monitoring & logging**: Prometheus and Node Exporter with Grafana dashboards for the servers, the database and the application, plus central logging with Grafana Alloy and Loki. All deployed by Ansible.
-- **Secrets management**: moved all hardcoded passwords to Ansible Vault, so provisioning runs without manual steps.
-- **Reproducible setup**: the environment can be rebuilt from scratch without manual server configuration.
-
-*🔒 Repository is private: due to HoGent privacy rules this repo can't be made public yet. Happy to walk through it on request.*
-
-### 🖥️ [Windows Server II – Automated AD Infrastructure & SQL Server High Availability](https://github.com/nicostan15/Windows-Server-II-portofolio) (HoGent)
-*Windows Server 2025 domain deployed via Vagrant & PowerShell, extended with a highly available SQL Server backend for an HTTPS web app.*
-- **Automation-first**: single `vagrant up` deploys AD DS, primary/secondary DNS with zone transfers, an Enterprise Root CA with Web Enrollment, and DHCP across 3 Windows Server Core VMs + 1 Windows 11 RSAT client.
-- **Security**: CA trust distributed via GPO, default-deny Windows Firewall with role-scoped rules applied idempotently on every boot.
-- **High availability**: 2-node Windows Server Failover Cluster with file share witness, running a SQL Server 2025 **Always On Availability Group** (synchronous commit, automatic failover, automatic seeding) behind a listener.
-- **Web app**: ASP.NET Core Blazor app on IIS over HTTPS with a certificate from the domain CA, connecting to the AG listener with least-privilege Windows authentication.
-- **Verified failover**: took each node down in turn; the database, SSMS access and the web app kept working without data loss.
-- **Troubleshooting**: fixed cluster nodes dropping out after reboot (firewall script disabling the built-in cluster rules used by the virtual cluster adapter), recovered a corrupted SQL registry after a failed `Enable-SqlAlwaysOn`, and resolved missing WSFC permissions for the SQL service.
-
-### 🛠️ System Engineering Project (HoGent)
-*Trajectory for managing scalable IT-infrastructure.*
-- **Cloud & Containerization**: WordPress on **Azure**, management via **Docker**.
-- **Enterprise-ready**: Setup of **NetBox** (IPAM), **Nextcloud**, and **High Availability database clusters** (MariaDB).
-- **Network Simulation**: Complex topologies in **Packet Tracer** (IPv4/IPv6).
-- **Storage & PXE**: Enterprise storage (RAID/NFS/iSCSI) & network-based booting.
-
-*🔒 Repository is private: due to HoGent privacy rules this repo can't be made public yet. Happy to walk through it on request.*
-
-### 🛡️ Cybersecurity & Exploit Research (HoGent NPE)
-*Analyses and proof-of-concept research for RCE vulnerabilities in controlled lab environments.*
-- **[Langflow RCE (CVE-2026-33017)](https://github.com/Jorrit-VM/CVE-2026-33017)**: PoC analysis, automation & hardening recommendations.
-- **[Cacti RCE (CVE-2022-46169)](https://github.com/nicostan15/CVE-2022-46169)**: Exploit research (Auth bypass + Command injection).
-
-### 🎮 Software Development (Alhambra Dice Game)
-*Object-oriented Java application based on a 3-tier architecture.*
-- Focus: software analysis (UML/DCD), database design (MySQL), and high-quality code (JUnit/Javadoc).
-
-### 🏠 [Personal HomeLab – Proxmox & Security Lab](https://github.com/nicostan15/homelab)
-*Mini PC running Proxmox, every service in its own LXC container. Mostly used to practice networking and security.*
-- **SIEM**: **Wazuh** with agents on every container and the Proxmox host, custom detection rules and alerts to my phone (ntfy).
-- **Active response**: SSH brute force or a honeypot login gets the attacker's IP blocked for 10 minutes on every machine at once.
-- **Deception**: **OpenCanary** honeypot posing as a NAS with fake FTP, SSH, Telnet, web login, MySQL, VNC and Redis.
-- **Vulnerability scanning**: weekly **Greenbone** scan of the whole network, findings fixed (weak SSH MACs, exposed `.git` folder).
-- **Backups**: **Proxmox Backup Server** with daily incremental, deduplicated backups (5× smaller), encrypted offsite sync to OneDrive and weekly verification.
-- **Monitoring**: **Prometheus** and **Grafana** with graphs of the host, every container, power usage, Wazuh alerts and backups, kept for 90 days. **Speedtest Tracker** measures the internet speed every 2 hours, and the dashboard shows live traffic per container.
-- **Network & services**: **Pi-hole** DNS, **Caddy** reverse proxy, **Tailscale** for remote access (no open ports), **Jellyfin** with Intel QSV transcoding.
-- **Automation**: monthly updates with snapshots first, disk health monitoring (SMART) and a self-built **Homepage** dashboard.
-
----
-
-## 💼 Work experience
-
-### Crew Member  
-**McDonald's – Ninove** | **Nov 2024 – present**
-
-- Work in a fast-paced team environment, communicate customer-oriented, and remain flexible under pressure.
-
-### Construction Worker  
-**Maridecor – Bouwsector** | **Summer 2022 & 2023**
-
-- Supported construction projects with precision, responsibility, and teamwork.
-  
----
-
-## 🌍 Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Dutch-Native-2f855a?style=for-the-badge&logo=googletranslate&logoColor=white" />
-  <img src="https://img.shields.io/badge/Romanian-Native-2f855a?style=for-the-badge&logo=googletranslate&logoColor=white" />
-  <img src="https://img.shields.io/badge/English-Advanced-2563eb?style=for-the-badge&logo=googletranslate&logoColor=white" />
-  <img src="https://img.shields.io/badge/French-Good-7c3aed?style=for-the-badge&logo=googletranslate&logoColor=white" />
-</p>
-
----
-
-## 🤝 Soft skills
-
-Eager to learn · Team player · Stress-resistant · Flexible · Proactive
-
----
-
-## 📫 Contact
-
-- Email: [nicholas.c.stanescu@gmail.com](mailto:nicholas.c.stanescu@gmail.com)
-- Portfolio: [nicostan15.github.io](https://nicostan15.github.io)
-- GitHub: [nicostan15](https://github.com/nicostan15)
-- LinkedIn: [Nicholas Stanescu](https://www.linkedin.com/in/nicholas-stanescu-b6b120422/)
+- **Systems and networking:** Linux, Windows Server, Active Directory, Cisco IOS, Proxmox
+- **Automation:** Ansible, Vagrant, Docker, Kubernetes, Jenkins, Bash, PowerShell
+- **Security:** Wazuh, Burp Suite, Wireshark, Nmap, Kali Linux
+- **Code:** Python, Java, JavaScript, SQL
