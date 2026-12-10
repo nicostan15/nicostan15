@@ -1,5 +1,7 @@
 # Nicholas Stanescu
 
+**Portfolio: [nicostan15.github.io](https://nicostan15.github.io)**
+
 <p align="center">
   <img src="https://img.shields.io/badge/IT%20Student-Network%20%26%20Infrastructure-1f4e79?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/Location-Ninove%2C%20Belgium-2f6f9f?style=for-the-badge&logo=googlemaps&logoColor=white" />
@@ -142,15 +144,6 @@ Network scanning · Packet analysis · Web security · Vulnerability analysis ·
 - **Monitoring**: **Prometheus** and **Grafana** with graphs of the host, every container, power usage, Wazuh alerts and backups, kept for 90 days. **Speedtest Tracker** measures the internet speed every 2 hours, and the dashboard shows live traffic per container.
 - **Network & services**: **Pi-hole** DNS, **Caddy** reverse proxy, **Tailscale** for remote access (no open ports), **Jellyfin** with Intel QSV transcoding.
 - **Automation**: monthly updates with snapshots first, disk health monitoring (SMART) and a self-built **Homepage** dashboard.
-
-What happens when someone logs in to the honeypot (replay with an example IP, try it yourself on [my portfolio](https://nicostan15.github.io/#projects)):
-
-<a href="https://nicostan15.github.io/#projects">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/honeypot-dark.svg">
-    <img src="assets/honeypot-light.svg" width="640" alt="Animation: a login attempt on the honeypot triggers a Wazuh rule, after which the IP address is blocked on every machine">
-  </picture>
-</a>
 
 ---
 
