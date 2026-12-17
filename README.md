@@ -35,7 +35,7 @@ Private repository because of school rules. Happy to walk you through it.
 
 Two critical remote code execution vulnerabilities, reproduced in an isolated lab: [Langflow (CVE-2026-33017)](https://github.com/Jorrit-VM/CVE-2026-33017) and [Cacti (CVE-2022-46169)](https://github.com/nicostan15/CVE-2022-46169). Both include the steps to reproduce and how to defend against it.
 
-### System Engineering Project
+### [System Engineering Project](https://github.com/nicostan15/system-engineering-project)
 *Sep 2025 – Dec 2025 · group project*
 
 A full IT infrastructure from the ground up: a segmented Cisco network with VLANs and least-privilege access lists, redundant Active Directory with DHCP failover, NetBox filled through its API, and WordPress on Docker behind a reverse proxy.
